@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xliff version="1.2" xmlns="urn:oasis:names:tc:xliff:document:1.2">
+  <file source-language="en" target-language="pt-BR" datatype="plaintext" original="game">
+    <body>
+      <trans-unit id="u1" resname="mara_fuel">
+        <source>We need fuel. The gas station is two miles ahead.</source>
+        <target>Precisamos de combustível. O Posto de Gasolina fica a três quilômetros daqui.</target>
+        <note>Mara</note>
+      </trans-unit>
+      <trans-unit id="u2" resname="theo_gate">
+        <source>The gate is locked. Find a wrench!</source>
+        <target>O portão está trancado. Encontre uma chave de boca!</target>
+        <note>Theo</note>
+      </trans-unit>
+      <trans-unit id="u3" resname="ui_press">
+        <source>Press <x id="1"/> to continue</source>
+        <target>Pressione para continuar</target>
+      </trans-unit>
+    </body>
+  </file>
+</xliff>

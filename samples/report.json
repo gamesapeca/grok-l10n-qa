@@ -1,0 +1,30 @@
+{
+  "summary": {
+    "entries": 9,
+    "deterministic_errors": 3,
+    "deterministic_warnings": 0,
+    "grok_fails": 0,
+    "grok_reviewed": 0
+  },
+  "issues": [
+    {
+      "key": "dlg_mara_02",
+      "kind": "glossary",
+      "severity": "error",
+      "detail": "Source uses 'health potion'; approved translation 'Poção de Vida' not found in target."
+    },
+    {
+      "key": "sys_save",
+      "kind": "untranslated",
+      "severity": "error",
+      "detail": "Target is identical to the source (possible leftover)."
+    },
+    {
+      "key": "ui_shop",
+      "kind": "placeholder_mismatch",
+      "severity": "error",
+      "detail": "Placeholders/tags differ. Source: ['{0}', '{1}'] Target: ['{0}']"
+    }
+  ],
+  "grok_reviews": []
+}

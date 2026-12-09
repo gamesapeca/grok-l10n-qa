@@ -1,0 +1,5 @@
+Key,Id,English(en),Portuguese(pt-BR)
+mara_fuel,101,"We need fuel. The gas station is two miles ahead.","Precisamos de combustível. O Posto de Gasolina fica a três quilômetros daqui."
+theo_gate,102,"The gate is locked. Find a wrench!","O portão está trancado. Encontre uma chave de boca!"
+ui_press,103,"Press {0} to continue","Pressione para continuar"
+npc_ok,104,"The bridge is safe now.","A ponte está segura agora."

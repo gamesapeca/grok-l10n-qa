@@ -1,0 +1,13 @@
+__pycache__/
+*.egg-info/
+build/
+dist/
+# Working artifacts of live audits — never publish real game data
+pilots/
+*-cache*.json
+*.partial.json
+golden.csv
+golden-band*.json
+golden-band*.md
+gloss.json
+.muse-*.json

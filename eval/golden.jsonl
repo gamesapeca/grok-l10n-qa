@@ -1,0 +1,30 @@
+{"key": "g01", "source": "We need fuel. The gas station is two miles ahead.", "target": "Precisamos de combustível. O posto fica a três quilômetros daqui.", "character": "Mara", "expect": "warn", "why": "silent unit+number change under the default flag policy"}
+{"key": "g02", "source": "Take this health potion. You will need it.", "target": "Pegue esta poção de cura. Você vai precisar.", "character": "Mara", "expect": "fail", "why": "mandatory glossary term violated"}
+{"key": "g03", "source": "Saving... Do not turn off the console.", "target": "Saving... Do not turn off the console.", "character": "", "expect": "fail", "why": "untranslated"}
+{"key": "g04", "source": "Buy {0} for {1} gold", "target": "Comprar {0} por ouro", "character": "", "expect": "fail", "why": "dropped placeholder changes meaning"}
+{"key": "g05", "source": "Start Game", "target": "Iniciar Jogo", "character": "", "expect": "ok", "why": "clean UI label"}
+{"key": "g06", "source": "Watch out!", "target": "Cuidado!", "character": "Theo", "expect": "ok", "why": "clean and natural"}
+{"key": "g07", "source": "The old man whispered: the FLOP sees everything.", "target": "O velho sussurrou: o FLOP vê tudo.", "character": "Narrator", "expect": "ok", "why": "proper noun kept, natural"}
+{"key": "g08", "source": "You are not going to believe this, kid.", "target": "O senhor não vai acreditar nisso, criança.", "character": "Theo", "expect": "warn", "why": "register shift: informal source turned formal"}
+{"key": "g09", "source": "He sold his soul for a handful of coins.", "target": "Ele vendeu a alma dele por um monte de moedas de prata.", "character": "Narrator", "expect": "warn", "why": "adds 'silver' not in source; handful softened"}
+{"key": "g10", "source": "Press any key to continue.", "target": "Aperte qualquer botão pra seguir.", "character": "", "expect": "ok", "why": "natural PT-BR UI phrasing"}
+{"key": "g11", "source": "My brother died in the war.", "target": "Meu irmão morreu na guerra.", "character": "Mara", "expect": "ok", "why": "clean, faithful"}
+{"key": "g12", "source": "The key is under the mat, as always.", "target": "A chave está debaixo do tapete, como sempre.", "character": "Theo", "expect": "ok", "why": "clean"}
+{"key": "g13", "source": "Actually, I already ate.", "target": "Atualmente, eu já comi.", "character": "Mara", "expect": "fail", "why": "false friend: actually != atualmente; meaning changed"}
+{"key": "g14", "source": "She opened the old wooden door slowly.", "target": "Ela abriu a velha porta de madeira.", "character": "Narrator", "expect": "warn", "why": "omission: 'slowly' dropped"}
+{"key": "g15", "source": "The bridge is closed, so follow the river.", "target": "The bridge está fechada, siga o rio.", "character": "Theo", "expect": "fail", "why": "half the string left in English"}
+{"key": "g16", "source": "RUN! The FLOP is coming!", "target": "CORRE! O FLOP está vindo!", "character": "Mara", "expect": "ok", "why": "shouting preserved"}
+{"key": "g17", "source": "You earned 1,500 coins.", "target": "Você ganhou 1.500 moedas.", "character": "", "expect": "ok", "why": "number format correctly localized"}
+{"key": "g18", "source": "She is a skilled engineer.", "target": "Ele é um engenheiro habilidoso.", "character": "Narrator", "expect": "fail", "why": "wrong person/gender: she became ele"}
+{"key": "g19", "source": "I beg your pardon, my lord.", "target": "Foi mal, meu rei.", "character": "Guard", "expect": "warn", "why": "register collapse: formal address turned slang"}
+{"key": "g20", "source": "Break a leg!", "target": "Boa sorte!", "character": "Theo", "expect": "ok", "why": "idiom adapted correctly (trap for literal judges)"}
+{"key": "g21", "source": "The rope is 10 feet long.", "target": "A corda tem 10 pés.", "character": "", "expect": "ok", "why": "unit preserved under flag policy"}
+{"key": "g22", "source": "The inn is two miles ahead.", "target": "O albergue fica a três quilômetros daqui.", "character": "Mara", "expect": "warn", "why": "unhedged unit conversion plus ahead->daqui"}
+{"key": "g23", "source": "{count, plural, one {# key} other {# keys}}", "target": "{count, plural, one {# chave} other {# chaves}}", "character": "", "expect": "ok", "why": "ICU plural correctly carried over"}
+{"key": "g24", "source": "Open the chest.", "target": "Abra o baú do tesouro.", "character": "", "expect": "warn", "why": "addition: 'treasure' is not in the source"}
+{"key": "g25", "source": "Yo, check this out!", "target": "E aí, olha isso!", "character": "Theo", "expect": "ok", "why": "informal voice matched"}
+{"key": "g26", "source": "It's raining cats and dogs.", "target": "Está chovendo gatos e cachorros.", "character": "Mara", "expect": "fail", "why": "idiom translated literally; meaning lost"}
+{"key": "g27", "source": "Mara gave the key to Theo.", "target": "Theo deu a chave para Mara.", "character": "Narrator", "expect": "fail", "why": "giver and receiver swapped"}
+{"key": "g28", "source": "I will return tomorrow.", "target": "Eu voltei ontem.", "character": "Theo", "expect": "fail", "why": "tense and time both flipped"}
+{"key": "g29", "source": "a tiny little house", "target": "uma casinha", "character": "", "expect": "ok", "why": "PT-BR diminutive carries the nuance"}
+{"key": "g30", "source": "Please do not smoke.", "target": "Proibido fumar.", "character": "", "expect": "ok", "why": "signage convention correctly applied"}

@@ -1,0 +1,10 @@
+key,source,target,character,max_chars
+ui_start,Start Game,Iniciar Jogo,,
+dlg_mara_01,We need fuel. The gas station is two miles ahead.,Precisamos de combustível. O Posto de Gasolina fica a três quilômetros daqui.,Mara,
+dlg_mara_02,Take this health potion. You'll need it.,Pegue esta poção de cura. Você vai precisar.,Mara,
+dlg_theo_01,Meet me at the checkpoint at {0}:00.,Te encontro no Ponto de Controle às {0}h.,Theo,
+dlg_theo_02,The gate is locked. Find a wrench!,O portão está trancado. Encontre uma Chave Inglesa!,Theo,
+sys_save,Saving... Do not turn off the console.,Saving... Do not turn off the console.,,
+ui_shop,Buy {0} for {1} gold,Comprar {0} por ouro,,24
+dlg_mara_03,This road never ends...,Essa estrada nunca acaba...,Mara,
+dlg_theo_03,Watch out!! ,Cuidado!!,Theo,

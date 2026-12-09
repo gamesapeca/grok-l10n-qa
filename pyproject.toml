@@ -1,0 +1,17 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "grok-l10n-qa"
+version = "1.4.1"
+description = "Audit game localization with deterministic checks and a Grok (xAI) judgment layer."
+readme = "README.md"
+license = { text = "MIT" }
+requires-python = ">=3.10"
+
+[project.scripts]
+grok-l10n-qa = "grok_l10n_qa.audit:main"
+
+[tool.setuptools]
+packages = ["grok_l10n_qa"]
