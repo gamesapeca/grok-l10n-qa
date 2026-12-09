@@ -1,5 +1,12 @@
 # Changelog
 
+## 1.0.2 — 2026-12-08
+- Documentation patch: corrected a stale line in
+  docs/DEVELOPMENT.md that still named grok-4 as the client
+  default (it is grok-4.3 since v0.4.2). No code changes.
+- This release also publishes the GitHub Action to the
+  GitHub Marketplace.
+
 ## 1.0.1 — 2026-12-08
 - GitHub Action: the repository root now carries a composite
   `action.yml`, so any project can audit its string tables in CI with
