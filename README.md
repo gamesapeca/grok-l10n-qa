@@ -122,11 +122,13 @@ interrupted audit of a full game never restarts from zero.
 
 ## Status
 
-- **v1.3.2** is the frozen, fully verified release (benchmark + real-game
-  triangulation proof).
-- `main` carries the v1.4.x features (decision memory, boundary-band
-  re-judgment, tunable thresholds) with their own verification record in
-  the benchmark file — including the runs that did *not* pass, and why.
+- **1.0.0** is the first public release. Its judge configuration is the
+  one verified end-to-end on a real game (benchmark 24/30 = 80% with
+  grok-4.3, triangulation proof 12 fail → 1 fail), and it includes the
+  verified decision-memory, boundary-band and threshold features. The
+  internal development history (0.1.0–1.4.1) — including the runs that
+  did *not* pass verification, and why — is preserved in the
+  [`CHANGELOG`](CHANGELOG.md) and [`eval/BENCHMARK.md`](eval/BENCHMARK.md).
 
 ## Roadmap
 
