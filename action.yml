@@ -1,0 +1,60 @@
+name: "GrokL10n QA"
+description: "Audit game localization string tables — deterministic checks plus an optional Grok (xAI) judgment layer."
+author: "gamesapeca"
+branding:
+  icon: "check-circle"
+  color: "blue"
+inputs:
+  strings:
+    description: "Path to the string table (CSV, JSON, PO, XLIFF or Unity Localization CSV), relative to your repository"
+    required: true
+  glossary:
+    description: "Path to a glossary JSON file (optional)"
+    required: false
+    default: ""
+  grok:
+    description: "Enable the Grok judgment layer (requires xai-api-key)"
+    required: false
+    default: "false"
+  xai-api-key:
+    description: "xAI API key — pass it via secrets, never in plain text"
+    required: false
+    default: ""
+  model:
+    description: "Grok model for the judgment layer"
+    required: false
+    default: "grok-4.3"
+  extra-args:
+    description: "Extra CLI arguments, e.g. --target-lang en or --band-repeat 1"
+    required: false
+    default: ""
+outputs:
+  report-md:
+    description: "Path to the generated Markdown report"
+    value: ${{ steps.audit.outputs.report-md }}
+runs:
+  using: "composite"
+  steps:
+    - uses: actions/setup-python@v5
+      with:
+        python-version: "3.12"
+    - id: audit
+      shell: bash
+      env:
+        XAI_API_KEY: ${{ inputs.xai-api-key }}
+        GROK_MODEL: ${{ inputs.model }}
+      working-directory: ${{ github.action_path }}
+      run: |
+        args=("$GITHUB_WORKSPACE/${{ inputs.strings }}" --out "$RUNNER_TEMP/grokl10n-report")
+        if [ -n "${{ inputs.glossary }}" ]; then args+=(--glossary "$GITHUB_WORKSPACE/${{ inputs.glossary }}"); fi
+        if [ "${{ inputs.grok }}" = "true" ]; then args+=(--grok); fi
+        if [ -n "${{ inputs.extra-args }}" ]; then args+=(${{ inputs.extra-args }}); fi
+        echo "report-md=$RUNNER_TEMP/grokl10n-report.md" >> "$GITHUB_OUTPUT"
+        python -m grok_l10n_qa "${args[@]}"
+    - uses: actions/upload-artifact@v4
+      if: always()
+      with:
+        name: grokl10n-report
+        path: |
+          ${{ runner.temp }}/grokl10n-report.md
+          ${{ runner.temp }}/grokl10n-report.json

@@ -1,5 +1,14 @@
 # Changelog
 
+## 1.0.1 — 2026-12-08
+- GitHub Action: the repository root now carries a composite
+  `action.yml`, so any project can audit its string tables in CI with
+  `uses: gamesapeca/grok-l10n-qa@v1.0.1`. Inputs mirror the CLI
+  (strings, glossary, grok, xai-api-key, model, extra-args); reports
+  are uploaded as workflow artifacts and the job fails on findings,
+  like the CLI's exit code. The action's command path was validated
+  locally against the bundled samples before release.
+
 ## 1.0.0 — first public release, 2026-12-08
 Public numbering starts here. The code in this release is the
 culmination of the internal development line recorded below

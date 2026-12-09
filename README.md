@@ -78,6 +78,20 @@ register shifts and borderline severity calls are the known hard tail,
 and the pipeline is designed so a judge miss does not become a shipped
 error (deterministic gate + adjudication against the original).
 
+## Use it as a GitHub Action
+
+```yaml
+- uses: gamesapeca/grok-l10n-qa@v1.0.1
+  with:
+    strings: path/to/your-table.csv
+    glossary: path/to/glossary.json   # optional
+    grok: "true"                      # optional — judgment layer
+    xai-api-key: ${{ secrets.XAI_API_KEY }}
+```
+
+The job fails when the audit finds errors (or Grok fails), and the
+Markdown + JSON reports are uploaded as a workflow artifact.
+
 ## Quickstart
 
 ```bash
@@ -135,7 +149,7 @@ interrupted audit of a full game never restarts from zero.
 - [ ] Character voice sheets as first-class input
 - [ ] Vectorized (TF-IDF) precedent retrieval
 - [ ] Suspicion-triggered re-judgment of `ok` verdicts (length-expansion)
-- [ ] GitHub Action
+- [x] GitHub Action
 
 ## Tests
 
