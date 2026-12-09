@@ -1,5 +1,18 @@
 # Changelog
 
+## 1.0.0 — first public release, 2026-12-08
+Public numbering starts here. The code in this release is the
+culmination of the internal development line recorded below
+(0.1.0 -> 1.4.1, all built and verified on 2026-12-08); the judge
+configuration it ships is the one verified end-to-end on a real
+game (frozen internally as 1.3.2: benchmark 24/30 = 80% with
+grok-4.3, triangulation proof 12 fail -> 1 fail on absolved lines),
+together with the verified 1.4.x features (decision memory,
+boundary-band re-judgment, tunable thresholds). The full internal
+history — including the versions that failed verification and why —
+is kept below, unedited, as the project's lab notebook.
+
+
 ## Freeze verdict — 2026-12-08
 v1.4.1 does NOT freeze. The pre-written rule required no
 non-contested regression against the double-baseline cases; the
