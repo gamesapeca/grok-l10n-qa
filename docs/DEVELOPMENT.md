@@ -30,8 +30,10 @@ community xAI skills summarizing docs.x.ai.
   `additionalProperties: false` on the root object.
 - grok-4 does **not** support `presence_penalty`, `frequency_penalty` or
   `stop` — sending them errors. Never add them.
-- Model ids are discovered via `GET /v1/language-models`; this client
-  defaults to `grok-4` and is overridable with `GROK_MODEL`.
+- Model ids are discovered via `GET /v1/language-models`; the client
+  default was `grok-4` when this section was verified and is
+  `grok-4.3` since v0.4.2 (see "Model choice" below), overridable
+  with `GROK_MODEL`.
 - Note: xAI positions Chat Completions as the legacy surface and the
   Responses API as where new features land first. Re-evaluate the
   endpoint choice when adding tools/search features.
